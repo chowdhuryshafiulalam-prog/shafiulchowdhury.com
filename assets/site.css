@@ -518,3 +518,32 @@ p {
     scroll-behavior: auto;
   }
 }
+
+.book-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+}
+.book-copy h2 + p { margin-top: 1rem; }
+.book-covers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 26px);
+}
+.book-covers figure { margin: 0; }
+.book-covers a { display: block; cursor: zoom-in; }
+.book-covers img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--silver);
+}
+.book-covers figcaption {
+  margin-top: .5rem;
+  color: var(--warm);
+  font-size: .9rem;
+}
+@media (max-width: 760px) {
+  .book-feature { grid-template-columns: 1fr; }
+}
